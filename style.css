@@ -1,0 +1,67 @@
+/* Estilo para o corpo da página */
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: blue;
+    background-image : url(https://t4.ftcdn.net/jpg/02/40/63/55/360_F_240635575_EJifwRAbKsVTDnA3QE0bCsWG5TLhUNEZ.jpg);
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    box-shadow: #0b1630 7px 7px 10px;
+}
+/* estilo para o container principal da ficha */
+.container {
+    background-color: #ffffff;
+    border: #13285a 3px solid;
+    border-radius: 80px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0,1);
+    max-width: 800px;
+    padding: 80px;
+    text-align: center;
+}
+/* estilo para a imagem do personagem */
+.personagem-foto {
+    width: 250px;
+    height: 250px;
+    border: #13285a 3px solid;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 25px;
+    box-shadow: #333333 4px 4px 4px;
+}
+
+h1{
+    font-family: 'Oswald', sans-serif;
+    text-shadow: #333333 2px 2px 4px;
+}
+/* estilo para os titulos */
+.personagem-nome {
+    color: #47468a;
+    font-size: 2.5rem;
+    margin: 5px 0 5px;
+}
+.personagem-titulo {
+    color: #888888;
+    font-size: 1.2em;
+    font-style: italic;
+    margin: 0;
+}
+/* Estilo para a biografia */
+.ficha-habilidades {
+    line-height: 1.0;
+    color: #464646;
+}
+/*Estlo para a lista de habilidades */
+.ficha-habilidades h3 {
+    margin-top: 20px;
+    color: #333333;
+    border-bottom: 2px solid #dddddd;
+    padding-bottom: 5px;
+}
+
+li{
+    font-family: Oswald, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
